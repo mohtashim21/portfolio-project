@@ -2,13 +2,13 @@ import React from 'react'
 import { motion } from 'framer-motion'
 import { ArrowDownTrayIcon } from '@heroicons/react/24/outline'
 import Particle from '../components/Particle'
-import resumePDF from '../assets/Mohtashim_Maaz_Backend_Resume (1)'
+import resumePDF from '../assets/Mohtashim_Maaz_Resume_1.pdf'
 
 const ResumePage = () => {
     const handleDownload = () => {
         const link = document.createElement('a')
         link.href = resumePDF
-        link.download = 'Mohtashim_Maaz_Backend_Resume.pdf'
+        link.download = 'Mohtashim_Maaz_Resume.pdf'
         document.body.appendChild(link)
         link.click()
         document.body.removeChild(link)
